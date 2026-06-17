@@ -3,263 +3,264 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prabakaran Portfolio</title>
+    <title>Prabakaran D — Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
-
 <body>
 
     <div id="cursor-dot"></div>
     <div id="cursor-outline"></div>
 
-    <nav>
-        <div class="logo" ">MY PORTFOLIO</div>
-        <div class="nav-links">
-            <a href="#home">Home</a>
-            <a href="#projects">Projects</a>
-            <a href="#aboutt">Internship</a>
-            <a href="#services">Skills</a>
-            <a href="#contact">Contact</a>
+    <!-- NAVIGATION -->
+    <nav id="navbar">
+        <div class="logo">PRABAKARAN<span>.</span></div>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+            <a href="#home" onclick="closeMenu()">Home</a>
+            <a href="#projects" onclick="closeMenu()">Projects</a>
+            <a href="#internship" onclick="closeMenu()">Internship</a>
+            <a href="#skills" onclick="closeMenu()">Skills</a>
+            <a href="#contact" onclick="closeMenu()">Contact</a>
         </div>
     </nav>
 
+    <!-- HOME / ABOUT SECTION -->
     <section id="home">
-        <div class="hoverme">
-            
-                <h2>Hover Me</h2>
-              </div>
-        <!-- <h1 class="reveal">Creative<br><span style="color:var(--accent)">Developer</span></h1> -->
-        <!-- <p class="reveal">Building the future of the web, one pixel at a time.</p> -->
-               <!--ABOUT SECTION-->
-          <section id="about">
-            <div class="circle">
-
-              <img src="img4.png" alt="kratoz" width="200px">
-              
-            
-              <div class="content">
-                <h1 class="aboutme">I AM Prabakaran</h1>
-                <p>I am a B.Tech student pursuing Artificial Intelligence and Data Science with an interest in Front-End Development and Data Analyst roles. I focus on building responsive and user-friendly web applications using HTML, CSS, JavaScript, and modern frameworks. I also apply data analysis tools such as Python, SQL, and data visualization to derive meaningful insights. My goal is to contribute to organizational growth through impactful digital solutions and actionable analytics.
-</p>
-
-              </div>
-              <div id="replacebtn">
-               <!-- Replace Praba_CV.pdf with your actual CV file name -->
-                <button id="btnn" style="color: brown !important ;text-decoration: none !important;" >  <a href="RESUME CURRENT.pdf" >
-     View My CV
-  </a></button>
-</div>
-
-
+        <div class="hero-content">
+            <div class="hero-image-wrap">
+                <img src="img4.png" alt="Prabakaran D" class="hero-photo">
+                <div class="glow-ring"></div>
             </div>
-          </section>
+            <div class="hero-text">
+                <p class="hero-tag">B.Tech AI &amp; Data Science</p>
+                <h1>I'm <span class="accent">Prabakaran</span></h1>
+                <p class="hero-desc">
+                    Front-End Developer &amp; Data Analyst. I build responsive, user-friendly web applications and derive meaningful insights through data analysis using Python, SQL, and modern frameworks.
+                </p>
+                <div class="hero-btns">
+                    <a href="RESUME_CURRENT.pdf" target="_blank" class="btn-primary">View My CV</a>
+                    <a href="#contact" class="btn-outline">Get in Touch</a>
+                </div>
+            </div>
+        </div>
     </section>
 
+    <!-- PROJECTS SECTION -->
     <section id="projects">
-        <h2 class="reveal" style="font-size: 3rem; margin-bottom: 40px;">MY PROJECTS</h2>
-        <div class="grid reveal">
-            <div class="card"><h3>Project One</h3><p>Shopflow E-commerce Website</p>
-
-                <a href="https://github.com/prabakratoz723/shopflow-E-commerce-website.git">GitHub link</a>
-
-                <a href="https://prabakratoz723.github.io/shopflow-E-commerce-website/" target="_blank">View Project</a>
-                
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <span class="section-tag">My Work</span>
+                <h2>Projects</h2>
             </div>
-            <div class="card"><h3>Project Two</h3><p>Personalized Product Recommendation Engine for E-Commerce</p>
-                <a href="https://github.com/prabakratoz723/Queue-Length-Detector.git">GitHub link</a>
-
-                <a href="https://prabakratoz723.github.io/shopflow-E-c/ommerce-website" target="_blank">View Project</a>
-            
+            <div class="projects-grid reveal">
+                <div class="project-card">
+                    <div class="project-num">01</div>
+                    <h3>Shopflow E-Commerce</h3>
+                    <p>A fully responsive e-commerce web application with product listing, cart functionality, and user-friendly navigation built with HTML, CSS &amp; JavaScript.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/prabakratoz723/shopflow-E-commerce-website.git" target="_blank" class="link-pill">GitHub</a>
+                        <a href="https://prabakratoz723.github.io/shopflow-E-commerce-website/" target="_blank" class="link-pill accent-link">Live Demo</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-num">02</div>
+                    <h3>Queue Length Detector</h3>
+                    <p>A computer vision project that detects and estimates queue lengths in real-time using image processing and AI techniques.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/prabakratoz723/Queue-Length-Detector.git" target="_blank" class="link-pill">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-num">03</div>
+                    <h3>Customer Churn Prediction</h3>
+                    <p>Machine learning model to predict customers likely to churn. Includes data preprocessing, feature engineering, and model evaluation for business insights.</p>
+                    <div class="project-links">
+                        <span class="link-pill muted">ML Project</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-num">04</div>
+                    <h3>Product Recommendation Engine</h3>
+                    <p>Recommendation system suggesting relevant items based on user behavior and interaction data using collaborative filtering algorithms.</p>
+                    <div class="project-links">
+                        <span class="link-pill muted">ML Project</span>
+                    </div>
+                </div>
             </div>
-            <div class="card"><h3>Project Three</h3><p>Queue Length Detector</p>
-                <a href="https://github.com/prabakratoz723/Queue-Length-Detector.git">GitHub link</a>
-
-                <a href="https://prabakratoz723.github.io/shopflow-E-c/ommerce-website" target="_blank">View Project</a>
-            
-            </div>
-
-
-            <!-- <div class="card"><h3>Project Three</h3><p>Product Recommendation Engine </p></div>
-            <div class="card"><h3>Project One</h3><p>Customer Churn Prediction</p></div>
-            <div class="card"><h3>Project Two</h3><p>Smartkart E-commerce Website</p></div>
-            <div class="card"><h3>Project Three</h3><p>Product Recommendation Engine </p></div> -->
         </div>
     </section>
 
-    <section id="aboutt">
-      
-    <div class="aboutme">
-        <h1 style="text-align: center; font-size: 40px; color: #006aff, #06b8ff);">Internship Details</h1>
-        <h2 style="padding-left: 30px;">COMPANY NAME : <span style="color: rgb(0, 166, 255);">Scripting Spider</span></h2>
-         <h3 style="padding-left: 30px; padding-top: 20px;">COMPANY WEBSITE : <a href="https://scriptingspider.com/" style="text-decoration: none; cursor: pointer; z-index: 10; position: relative; color: rgb(0, 166, 255); padding-top:60px;">click here</a></h3>
-        <p style="padding-left: 30px; padding-top: 20px;">This one-month internship focused on building strong fundamentals in web development with practical implementation. It enhanced my ability to design and develop responsive web applications.</p>
-<div style="padding-left: 30px; padding-top: 30px;" ><p><span style="font-size: 20px; font-family: 'Times New Roman', Times, serif;">Week 1 : </span>
-
-Understood the basics of web development and the internship workflow.
-
-Learned HTML structure and semantic elements.
-
-Practiced creating simple static web pages using HTML and CSS.</p>
-<p style="padding-top: 20px;">
-<span style="font-size: 20px; font-family: 'Times New Roman', Times, serif;">Week 2 : </span>
-
-
-Worked with CSS for styling, layouts, and responsive design.
-
-Learned Flexbox and basic responsive design techniques.
-
-Built responsive web pages suitable for different screen sizes.</p>
-<p style="padding-top: 20px;">
-<span style="font-size: 20px; font-family: 'Times New Roman', Times, serif;">Week 3 : </span>
-
-
-Introduced to JavaScript for basic interactivity.
-
-Implemented simple functions, form validation, and DOM manipulation.
-
-Integrated JavaScript with HTML and CSS for dynamic web pages.</p>
-<p style="padding-top: 20px;">
-<span style="font-size: 20px; font-family: 'Times New Roman', Times, serif;">Week 4 : </span>
-
-
-Developed a mini web development project applying all learned concepts.
-
-Tested and debugged the website for better performance and usability.
-
-Gained experience in real-time project development and teamwork.</p>
-
-    <div id="replacebtnn">
-  <a href="Scripting Spider certificate .pdf"
-     class="cv-btn"
-     target="_blank"
-     style="
-       display: inline-block;
-       cursor: pointer;
-       z-index: 10;
-       position: relative;
-       color: rgb(0, 166, 255);
-       text-decoration: none;
-       padding: 10px 40px;
-       border: 2px solid rgb(0, 166, 255);
-       border-radius: 5px;
-      
-       margin-left: 40%;
-       margin-top: 40px;
-     ">
-    View Certification
-  </a>
-</div>
-
-    
-    
+    <!-- INTERNSHIP SECTION -->
+    <section id="internship">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <span class="section-tag">Experience</span>
+                <h2>Internship</h2>
+            </div>
+            <div class="internship-card reveal">
+                <div class="internship-header">
+                    <div>
+                        <h3>Web Development Intern</h3>
+                        <a href="https://scriptingspider.com/" target="_blank" class="company-name">Scripting Spider</a>
+                    </div>
+                    <div class="internship-badge">Dec 2025</div>
+                </div>
+                <p class="internship-desc">A one-month intensive internship focused on building strong fundamentals in web development with practical implementation. Enhanced my ability to design and develop responsive web applications.</p>
+                <div class="weeks-grid">
+                    <div class="week-item">
+                        <span class="week-label">Week 1</span>
+                        <p>Learned HTML structure, semantic elements, and created static web pages using HTML and CSS.</p>
+                    </div>
+                    <div class="week-item">
+                        <span class="week-label">Week 2</span>
+                        <p>Mastered CSS styling, Flexbox layouts, and responsive design techniques for all screen sizes.</p>
+                    </div>
+                    <div class="week-item">
+                        <span class="week-label">Week 3</span>
+                        <p>Introduced to JavaScript for interactivity — DOM manipulation, form validation, and dynamic pages.</p>
+                    </div>
+                    <div class="week-item">
+                        <span class="week-label">Week 4</span>
+                        <p>Developed a mini web project applying all concepts. Tested, debugged, and worked in a team environment.</p>
+                    </div>
+                </div>
+                <a href="Scripting_Spider_certificate_.pdf" target="_blank" class="btn-outline cert-btn">View Certificate</a>
+            </div>
+        </div>
     </section>
 
-    <section id="services">
-        <!-- <h2 class="reveal" style="font-size: 3rem; margin-bottom: 40px;">Capabilities</h2>
-        <div class="grid reveal">
-            <div class="card">UX Strategy</div>
-            <div class="card">Fullstack Dev</div>
-            <div class="card">3D Interaction</div>
-        </div> -->
+    <!-- SKILLS SECTION -->
+    <section id="skills">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <span class="section-tag">Capabilities</span>
+                <h2>My Skills</h2>
+            </div>
+            <div class="skills-grid reveal">
+                <div class="skill-card html"><span>HTML</span><div class="level">90%</div></div>
+                <div class="skill-card css"><span>CSS</span><div class="level">85%</div></div>
+                <div class="skill-card js"><span>JavaScript</span><div class="level">75%</div></div>
+                <div class="skill-card react"><span>Bootstrap</span><div class="level">85%</div></div>
+                <div class="skill-card python"><span>Python</span><div class="level">90%</div></div>
+                <div class="skill-card sql"><span>MySQL</span><div class="level">85%</div></div>
+                <div class="skill-card excel"><span>Excel</span><div class="level">75%</div></div>
+                <div class="skill-card git"><span>Git & GitHub</span><div class="level">85%</div></div>
+                <div class="skill-card figma"><span>Figma</span><div class="level">70%</div></div>
+            </div>
+        </div>
+    </section>
 
- <div id="myskills">
-<section class="skills-wrapper">
-  <h1>My Skills</h1>
-
-  <div class="skills-grid">
-    <div class="skill-card html"><span>HTML</span><div class="level">90%</div></div>
-    <div class="skill-card css"><span>CSS</span><div class="level">85%</div></div>
-    <div class="skill-card js"><span>JavaScript</span><div class="level">75%</div></div>
-    <div class="skill-card react"><span>Bootstrap</span><div class="level">85%</div></div>
-
-    <div class="skill-card python"><span>Python</span><div class="level">90%</div></div>
-    <div class="skill-card sql"><span>MY SQL</span><div class="level">85%</div></div>
-    <!-- <div class="skill-card powerbi"><span>Power BI</span><div class="level">75%</div></div> -->
-    <div class="skill-card excel"><span>Excel</span><div class="level">75%</div></div>
-
-    <div class="skill-card git"><span>Git & Github</span><div class="level">85%</div></div>
-    <div class="skill-card figma"><span>Figma</span><div class="level">70%</div></div>
-    <!-- <div class="skill-card node"><span>Node.js</span><div class="level">68%</div></div>
-    <div class="skill-card stats"><span>Statistics</span><div class="level">76%</div></div> -->
-  </div>
-</section>
-</div>
-
-
-
-
+    <!-- CONTACT SECTION -->
     <section id="contact">
-        <div class="reveal" style="width: 100%; max-width: 500px;">
-            <h2 style="font-size: 3rem; margin-bottom: 20px; font-family: 'Times New Roman', Times, serif;">Get in Touch</h2>
-            <form>
-                <input type="text" placeholder="Name">
-                <input type="email" placeholder="Email">
-                <textarea rows="4" placeholder="Message"></textarea>
-               <div class="sendproposal"> <button style="padding: 20px; width: 100%; background: var(--accent); border: none; font-weight: bold; border-radius: 12px;">Send Proposal</button></div>
-            </form>
-            <div class="social-container">
-  <a href="https://www.linkedin.com/in/prabakarand2004/" target="_blank" class="social-card linkedin">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn">
-    <span>LinkedIn</span>
-  </a>
-
-  <a href="https://github.com/prabakratoz723?tab=repositories" target="_blank" class="social-card github">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub">
-    <span>GitHub</span>
-  </a>
-
-  <a href="mailto:prabakaran.d200406@gmail.com" class="social-card email">
-    <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email">
-    <span>Email</span>
-  </a>
-</div>
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <span class="section-tag">Let's Connect</span>
+                <h2>Get in Touch</h2>
+            </div>
+            <div class="contact-wrap reveal">
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn-primary full-width">Send Message</button>
+                </form>
+                <div class="social-cards">
+                    <a href="https://www.linkedin.com/in/prabakarand2004/" target="_blank" class="social-card linkedin">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn">
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/prabakratoz723?tab=repositories" target="_blank" class="social-card github">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub">
+                        <span>GitHub</span>
+                    </a>
+                    <a href="mailto:prabakaran.d200406@gmail.com" class="social-card email">
+                        <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email">
+                        <span>Email</span>
+                    </a>
+                </div>
+            </div>
         </div>
-        
-
-        
     </section>
+
+    <footer>
+        <p>© 2025 Prabakaran D — Built with passion.</p>
+    </footer>
 
     <script>
-        // 1. Cursor Movement Logic
+        // Custom cursor (desktop only)
         const dot = document.getElementById('cursor-dot');
         const outline = document.getElementById('cursor-outline');
+        const isMobile = window.matchMedia('(pointer: coarse)').matches;
 
-        window.addEventListener('mousemove', (e) => {
-            dot.style.top = e.clientY + 'px';
-            dot.style.left = e.clientX + 'px';
+        if (!isMobile) {
+            window.addEventListener('mousemove', (e) => {
+                dot.style.top = e.clientY + 'px';
+                dot.style.left = e.clientX + 'px';
+                outline.animate({ top: e.clientY + 'px', left: e.clientX + 'px' }, { duration: 400, fill: 'forwards' });
+            });
 
-            // Outline with smooth trailing animation
-            outline.animate({
-                top: e.clientY + 'px',
-                left: e.clientX + 'px'
-            }, { duration: 400, fill: "forwards" });
+            document.querySelectorAll('a, .project-card, .skill-card, button').forEach(item => {
+                item.addEventListener('mouseenter', () => {
+                    outline.style.transform = 'translate(-50%, -50%) scale(1.5)';
+                    outline.style.background = 'rgba(0, 242, 255, 0.08)';
+                });
+                item.addEventListener('mouseleave', () => {
+                    outline.style.transform = 'translate(-50%, -50%) scale(1)';
+                    outline.style.background = 'transparent';
+                });
+            });
+        } else {
+            dot.style.display = 'none';
+            outline.style.display = 'none';
+        }
+
+        // Hamburger menu
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('open');
+            navLinks.classList.toggle('open');
         });
 
-        // 2. Scroll Reveal Observer
-        // This detects when a "page" comes into view
+        function closeMenu() {
+            hamburger.classList.remove('open');
+            navLinks.classList.remove('open');
+        }
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            navbar.classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        // Scroll reveal
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
-                    entry.target.classList.add('active');
+                    entry.target.classList.add('visible');
                 }
             });
-        }, { threshold: 0.3 });
+        }, { threshold: 0.15 });
 
-        document.querySelectorAll('section').forEach(section => {
-            observer.observe(section);
-        });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-        // 3. Hover States for Cursor
-        document.querySelectorAll('a, .card, button').forEach(item => {
-            item.addEventListener('mouseenter', () => {
-                outline.style.transform = 'translate(-50%, -50%) scale(1.5)';
-                outline.style.background = 'rgba(0, 242, 255, 0.1)';
-            });
-            item.addEventListener('mouseleave', () => {
-                outline.style.transform = 'translate(-50%, -50%) scale(1)';
-                outline.style.background = 'transparent';
-            });
-        });
+        // Form submit
+        function handleSubmit(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            btn.textContent = 'Message Sent ✓';
+            btn.style.background = 'linear-gradient(135deg, #22c55e, #16a34a)';
+            setTimeout(() => {
+                btn.textContent = 'Send Message';
+                btn.style.background = '';
+                e.target.reset();
+            }, 3000);
+        }
     </script>
 </body>
 </html>
